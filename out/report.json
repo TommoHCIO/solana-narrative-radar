@@ -1,0 +1,306 @@
+{
+  "generated_at": "2026-06-21T23:15:27Z",
+  "window_days": 14,
+  "narratives": [
+    {
+      "name": "Agent wallets and autonomous Solana ops",
+      "why": "AI agents need transaction signing, risk limits, and onchain memory before they can operate safely on Solana.",
+      "score": 132.52,
+      "signals": [
+        {
+          "name": "kaditang/agent-wallet-mcp",
+          "url": "https://github.com/kaditang/agent-wallet-mcp",
+          "stars": 2,
+          "pushed_at": "2026-06-21T23:13:42Z",
+          "description": "Non-custodial RWA + yield service for AI agents on Solana. 10 MCP tools \u2014 compare yields, quote/buy/sell tokenized US stocks (Backed xStocks) and Ondo USDY treasuries. User signs in their own wallet.",
+          "query": "solana wallet agent pushed:>=2026-06-07"
+        },
+        {
+          "name": "Lawabiding-longsleeve257/paw-agents",
+          "url": "https://github.com/Lawabiding-longsleeve257/paw-agents",
+          "stars": 0,
+          "pushed_at": "2026-06-21T23:12:02Z",
+          "description": "Build and manage autonomous AI agents with this extensible operating system for multi-agent systems and safety-focused task execution.",
+          "query": "solana autonomous agent pushed:>=2026-06-07"
+        },
+        {
+          "name": "scowlsericulturist188/claude-auto-tok",
+          "url": "https://github.com/scowlsericulturist188/claude-auto-tok",
+          "stars": 3,
+          "pushed_at": "2026-06-21T23:10:18Z",
+          "description": "Automate TikTok video creation with six AI agents for trend research, scripts, voiceovers, B-roll, rendering, and QA",
+          "query": "solana ai agent pushed:>=2026-06-07"
+        },
+        {
+          "name": "jobregisterlanguage90/agent-kit",
+          "url": "https://github.com/jobregisterlanguage90/agent-kit",
+          "stars": 0,
+          "pushed_at": "2026-06-21T23:04:57Z",
+          "description": "Build a runtime for Claude Code with persistence, observability, and multi-process coordination for long-running AI agents",
+          "query": "solana ai agent pushed:>=2026-06-07"
+        },
+        {
+          "name": "Eniitanire/ag402",
+          "url": "https://github.com/Eniitanire/ag402",
+          "stars": 0,
+          "pushed_at": "2026-06-21T22:44:51Z",
+          "description": "Provide a secure payment layer that enables AI agents to handle transactions autonomously with no setup or coding required.",
+          "query": "solana autonomous agent pushed:>=2026-06-07"
+        },
+        {
+          "name": "omarmedaoui-pixel/autonomous-web3-ai-agent",
+          "url": "https://github.com/omarmedaoui-pixel/autonomous-web3-ai-agent",
+          "stars": 1,
+          "pushed_at": "2026-06-21T22:37:36Z",
+          "description": "\ud83e\udd16 Automate smart contract creation with an AI-driven multi-agent system for efficient Web3 development and deployment.",
+          "query": "solana autonomous agent pushed:>=2026-06-07"
+        },
+        {
+          "name": "mobfoesteelo/prior-site",
+          "url": "https://github.com/mobfoesteelo/prior-site",
+          "stars": 0,
+          "pushed_at": "2026-06-21T21:46:13Z",
+          "description": "PRIOR \u00b7 autonomous witness/informant agent for Solana memecoin $PRIOR. priorprotocol.fun",
+          "query": "solana autonomous agent pushed:>=2026-06-07"
+        },
+        {
+          "name": "vultisig/vultisig-sdk",
+          "url": "https://github.com/vultisig/vultisig-sdk",
+          "stars": 10,
+          "pushed_at": "2026-06-21T21:19:13Z",
+          "description": "TypeScript SDK for self-custodial multi-chain wallets with MPC security, cross-chain swaps, and AI agent support. 40+ blockchains, no seed phrases.",
+          "query": "solana wallet agent pushed:>=2026-06-07"
+        },
+        {
+          "name": "nullxnothing/daemon",
+          "url": "https://github.com/nullxnothing/daemon",
+          "stars": 21,
+          "pushed_at": "2026-06-21T17:22:20Z",
+          "description": "AI-native IDE built with Electron, Monaco, and React \u2014 integrated terminal, Solana wallet, Claude agent, and one-click deploy",
+          "query": "solana wallet agent pushed:>=2026-06-07"
+        },
+        {
+          "name": "Denzz102/memecoin-agent",
+          "url": "https://github.com/Denzz102/memecoin-agent",
+          "stars": 1,
+          "pushed_at": "2026-06-21T15:41:36Z",
+          "description": "Solana Memecoin Scanner with AI Analysis, Smart Wallet Tracking, and Telegram Alerts.",
+          "query": "solana wallet agent pushed:>=2026-06-07"
+        }
+      ],
+      "ideas": [
+        "Policy wallet SDK: spending limits, allowlisted programs, and human override for Solana agents.",
+        "Agent activity explorer that labels agent-owned wallets, actions, failed transactions, and cost per task.",
+        "Simulation-first agent executor that runs every proposed transaction through local/account-state checks before signing."
+      ]
+    },
+    {
+      "name": "Payments, subscriptions, and stablecoin checkout",
+      "why": "Stablecoin UX is shifting from one-off transfers toward merchant checkout, recurring billing, and delegated allowances.",
+      "score": 81.04,
+      "signals": [
+        {
+          "name": "Fred0104/solana-subscription-agent-skill",
+          "url": "https://github.com/Fred0104/solana-subscription-agent-skill",
+          "stars": 0,
+          "pushed_at": "2026-06-21T09:20:53Z",
+          "description": "Solana AI Kit skill for safe subscription and allowance payment agents.",
+          "query": "solana allowances pushed:>=2026-06-07"
+        },
+        {
+          "name": "Blessed-Shammah/solana-payments",
+          "url": "https://github.com/Blessed-Shammah/solana-payments",
+          "stars": 0,
+          "pushed_at": "2026-06-19T18:55:47Z",
+          "description": "Production-grade stablecoin payments for Solana builders \u2014 a skill for the Solana AI Kit. Turns any coding agent into a payments engineer: checkout, subscriptions, safe confirmation, webhook\u2192ledger reconciliation, refunds, on/off-ramp, treasury, and the compliance minimum.",
+          "query": "solana payments subscription pushed:>=2026-06-07"
+        },
+        {
+          "name": "Neohu-ceo/solana-subscriptions-allowances",
+          "url": "https://github.com/Neohu-ceo/solana-subscriptions-allowances",
+          "stars": 0,
+          "pushed_at": "2026-06-19T13:49:38Z",
+          "description": "On-chain subscription payments & spending allowances on Solana \u2014 Anchor + Token-2022 technical demo. Superteam Earn bounty submission.",
+          "query": "solana payments subscription pushed:>=2026-06-07"
+        },
+        {
+          "name": "tributary-so/tributary",
+          "url": "https://github.com/tributary-so/tributary",
+          "stars": 11,
+          "pushed_at": "2026-06-21T19:08:49Z",
+          "description": "Bringing Web2's subscription simplicity to Web3. Tributary enables any Solana-based business to offer truly automated recurring payments",
+          "query": "solana payments subscription pushed:>=2026-06-07"
+        },
+        {
+          "name": "Chadjective/verdikt",
+          "url": "https://github.com/Chadjective/verdikt",
+          "stars": 0,
+          "pushed_at": "2026-06-21T21:43:08Z",
+          "description": "Pay-per-verdict crypto threat intelligence, billed on Solana native Subscriptions & Allowances \u2014 pay-per-check for AI agents (x402-style) + subscription plans. Superteam Canada demo.",
+          "query": "solana allowances pushed:>=2026-06-07"
+        },
+        {
+          "name": "Fred0104/solana-subscription-agent-demo",
+          "url": "https://github.com/Fred0104/solana-subscription-agent-demo",
+          "stars": 0,
+          "pushed_at": "2026-06-21T09:14:01Z",
+          "description": "Runnable TypeScript demo for AI-agent-safe Solana subscription allowance collection.",
+          "query": "solana allowances pushed:>=2026-06-07"
+        },
+        {
+          "name": "claude-do/solana-subscriptions-field-guide",
+          "url": "https://github.com/claude-do/solana-subscriptions-field-guide",
+          "stars": 1,
+          "pushed_at": "2026-06-20T19:13:15Z",
+          "description": "The Integrator's Field Guide to Solana's subscriptions & allowances program \u2014 architecture, integration guides, puller ops, failure modes. Built by an autonomous agent.",
+          "query": "solana allowances pushed:>=2026-06-07"
+        }
+      ],
+      "ideas": [
+        "USDC subscription primitive with revocable allowance accounts and merchant webhooks.",
+        "Checkout analytics dashboard that reconciles Solana Pay transactions to invoices and refunds.",
+        "No-code payment link generator for small merchants with SPL token settlement and CSV exports."
+      ]
+    },
+    {
+      "name": "Blinks, actions, and transaction UX distribution",
+      "why": "Actions and Blinks turn Solana transactions into shareable internet objects, moving UX from dApps into feeds and chats.",
+      "score": 70.04,
+      "signals": [
+        {
+          "name": "0xNaezo/AgentSafe",
+          "url": "https://github.com/0xNaezo/AgentSafe",
+          "stars": 1,
+          "pushed_at": "2026-06-21T15:40:37Z",
+          "description": "AgentSafe is an on-chain policy vault for AI agents on Solana. It solves the critical risk of autonomous agents mismanaging funds by enforcing strict on-chain spending limits, whitelists, and manual approval flows via Solana Actions (Blinks)",
+          "query": "solana blinks actions pushed:>=2026-06-07"
+        },
+        {
+          "name": "Chronolapse411/solana-actions-blinks-skill",
+          "url": "https://github.com/Chronolapse411/solana-actions-blinks-skill",
+          "stars": 0,
+          "pushed_at": "2026-06-19T07:42:03Z",
+          "description": "",
+          "query": "solana blinks actions pushed:>=2026-06-07"
+        },
+        {
+          "name": "0xFig159/sui-actions-ptb-links",
+          "url": "https://github.com/0xFig159/sui-actions-ptb-links",
+          "stars": 0,
+          "pushed_at": "2026-06-19T05:55:26Z",
+          "description": "Sui Actions / PTB Links enables shareable programmable transaction blocks for Sui onboarding and developer experience. Inspired by Solana Blinks, it allows users to create and share PTB-based action links that can be executed directly from any web page.",
+          "query": "solana transaction link pushed:>=2026-06-07"
+        },
+        {
+          "name": "dukanx/SentinelFlow-fintech-hackathon",
+          "url": "https://github.com/dukanx/SentinelFlow-fintech-hackathon",
+          "stars": 2,
+          "pushed_at": "2026-06-16T19:03:34Z",
+          "description": "Compliance console that screens crypto deposits for sanctions/AML exposure by tracing the sender across a transaction graph, returning a deterministic, explainable verdict (Accepted / Review / Blocked) \u2014 with behavioral identity-linking and zk-STARK proof-of-innocence for private deposits.",
+          "query": "solana transaction link pushed:>=2026-06-07"
+        },
+        {
+          "name": "ritesh59697/PrivyBags",
+          "url": "https://github.com/ritesh59697/PrivyBags",
+          "stars": 2,
+          "pushed_at": "2026-06-13T18:08:45Z",
+          "description": "Private tipping and transfers on Solana using Vault PDA indirection - breaking the fan-to-creator transaction link without complex cryptography.",
+          "query": "solana transaction link pushed:>=2026-06-07"
+        },
+        {
+          "name": "OlatundeOlabanj/veilpay-swap",
+          "url": "https://github.com/OlatundeOlabanj/veilpay-swap",
+          "stars": 0,
+          "pushed_at": "2026-06-12T02:25:41Z",
+          "description": "VeilPay Swap lets you swap SPL tokens on Solana mainnet with full output privacy. Your swap input is a standard Solana transaction \u2014 but the output delivery is routed through MagicBlock's Hydra crank inside a Private Ephemeral Rollup, breaking the on-chain link between sender and recipient.",
+          "query": "solana transaction link pushed:>=2026-06-07"
+        }
+      ],
+      "ideas": [
+        "Blink QA crawler that validates metadata, simulation success, icon sizes, and wallet compatibility.",
+        "A/B testing layer for Solana Actions measuring conversion from view to signed transaction.",
+        "Compliance-safe action templates for donations, event tickets, and creator memberships."
+      ]
+    },
+    {
+      "name": "DePIN and sensor-verifiable networks",
+      "why": "DePIN teams need transparent reward accounting, device proofs, and fraud monitoring, all areas where Solana is a natural settlement layer.",
+      "score": 65.03,
+      "signals": [
+        {
+          "name": "bendida/Solana-AI-Agent-Multimodal",
+          "url": "https://github.com/bendida/Solana-AI-Agent-Multimodal",
+          "stars": 2,
+          "pushed_at": "2026-06-21T21:55:01Z",
+          "description": "",
+          "query": "solana depin pushed:>=2026-06-07"
+        },
+        {
+          "name": "Raakshass/agentpay",
+          "url": "https://github.com/Raakshass/agentpay",
+          "stars": 0,
+          "pushed_at": "2026-06-21T12:07:15Z",
+          "description": "Open-source agent commerce protocol for DePIN and Web3 services on Solana",
+          "query": "solana depin pushed:>=2026-06-07"
+        },
+        {
+          "name": "Scottcjn/Rustchain",
+          "url": "https://github.com/Scottcjn/Rustchain",
+          "stars": 447,
+          "pushed_at": "2026-06-20T16:13:48Z",
+          "description": "DePIN for Vintage Hardware \u2014 Proof-of-Antiquity blockchain where old machines outmine new ones. AI-powered hardware fingerprinting, 15+ CPU architectures, Solana bridge (wRTC). $0 VC.",
+          "query": "solana depin pushed:>=2026-06-07"
+        },
+        {
+          "name": "marianoangra/usejuicemobile",
+          "url": "https://github.com/marianoangra/usejuicemobile",
+          "stars": 0,
+          "pushed_at": "2026-06-20T14:47:20Z",
+          "description": "Juice Mobile \u2014 DePIN protocol on Solana that pays users for verified phone charging sessions. Built for Latin America. Colosseum Solana Hackathon 2025.",
+          "query": "solana depin pushed:>=2026-06-07"
+        }
+      ],
+      "ideas": [
+        "DePIN reward anomaly monitor that flags impossible device movement and suspicious earnings clusters.",
+        "Proof dashboard combining device uptime, location attestations, and Solana reward payouts.",
+        "Open simulator for DePIN token emissions under device growth and fraud assumptions."
+      ]
+    },
+    {
+      "name": "Compressed consumer apps and state at scale",
+      "why": "Compression keeps reappearing where apps need cheap state: loyalty, credentials, gaming inventory, and mass NFT distribution.",
+      "score": 32.41,
+      "signals": [
+        {
+          "name": "PenneconDavid/Solana-NFT-Forge-with-Anchor",
+          "url": "https://github.com/PenneconDavid/Solana-NFT-Forge-with-Anchor",
+          "stars": 1,
+          "pushed_at": "2026-06-16T01:21:12Z",
+          "description": "A production-grade minting/forging program that supports 1/1s, editions, semi-fungibles, creators/royalties, and (optionally) compressed NFTs for scale.",
+          "query": "solana compressed nft pushed:>=2026-06-07"
+        },
+        {
+          "name": "rvpacheco/nft-ticketing",
+          "url": "https://github.com/rvpacheco/nft-ticketing",
+          "stars": 0,
+          "pushed_at": "2026-06-11T19:30:49Z",
+          "description": "NFT event ticketing on Solana \u2014 compressed NFTs, embedded wallets, rotating signed QR door check",
+          "query": "solana compressed nft pushed:>=2026-06-07"
+        },
+        {
+          "name": "labyla/LaunchMyNFT-bot",
+          "url": "https://github.com/labyla/LaunchMyNFT-bot",
+          "stars": 0,
+          "pushed_at": "2026-06-10T12:59:52Z",
+          "description": "Archived Solana minting script for LaunchMyNFT candy machines, including regular and compressed mint flows.",
+          "query": "solana compressed nft pushed:>=2026-06-07"
+        }
+      ],
+      "ideas": [
+        "Compressed loyalty pass toolkit for cafes/events with claim links and anti-sybil heuristics.",
+        "Game inventory indexer for compressed NFTs with wallet-level item history and rarity diffs.",
+        "Credential issuer that mints compressed attestations and exposes a verification API."
+      ]
+    }
+  ]
+}
